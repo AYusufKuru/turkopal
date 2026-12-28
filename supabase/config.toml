@@ -1,0 +1,7 @@
+project_id = "turkopal"
+
+[functions.live-token]
+verify_jwt = true
+
+[functions.register-member]
+verify_jwt = false
